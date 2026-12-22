@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nasser Hafid · Cours particuliers maths, physique et sciences à Bruxelles</title>
-  <meta name="description" content="Comprendre une fois vaut mieux que réviser dix fois. Cours particuliers de maths, physique et sciences à domicile à Bruxelles (FR / NL), du primaire à la 6e secondaire." />
+  <meta name="description" content="Moins apprendre par cœur. Mieux comprendre. Cours particuliers de maths, physique et sciences à domicile à Bruxelles (FR / NL), du primaire à la 6e secondaire. Plus de 5 ans d'expérience et +25 élèves suivis." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
@@ -13,196 +13,275 @@
 </head>
 <body>
 
-  <!-- Header fixe semi-transparent -->
-  <header class="site-header" id="header">
+  <!-- Header fixe translucide -->
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Accueil cours.hafid.be">
-        <img src="logo-hafid.svg" alt="Logo Hafid" class="brand-logo" />
+        <span class="brand-logo-wrap">
+          <img src="logo-hafid.svg" alt="Logo Hafid" class="brand-logo" />
+        </span>
         <span class="brand-text">cours<span class="accent-dot">.</span>hafid</span>
       </a>
-      <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20je%20souhaite%20discuter%20de%20la%20situation%20scolaire%20de%20mon%20enfant." target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-dark">
-        Parler à Nasser
-      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#avis">Avis</a>
+        <a href="#methode">Méthode</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#questions">Questions</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+        </button>
+        <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20je%20souhaite%20discuter%20de%20la%20situation%20scolaire%20de%20mon%20enfant." target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-dark header-cta">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Menu mobile compact -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#avis">Avis</a>
+        <a href="#methode">Ma méthode</a>
+        <a href="#parcours">Qui suis-je</a>
+        <a href="#questions">Questions pratiques</a>
+        <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20je%20souhaite%20discuter%20de%20la%20situation%20scolaire%20de%20mon%20enfant." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg mobile-cta">
+          Me parler sur WhatsApp
+        </a>
+      </div>
     </div>
   </header>
 
-  <main id="top">
+  <main id="top" class="page-grid">
+    <div class="container bento-stack">
 
-    <!-- HERO : Asymétrique + texture cahier quadrillé + preuve concrète -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="slogan-line">Comprendre une fois vaut mieux que réviser dix fois.</p>
-          <h1 class="hero-title">
-            Quand votre enfant comprend enfin, tout change&nbsp;: <span class="text-accent">les notes, la confiance, et vos soirées.</span>
-          </h1>
+      <!-- LIGNE 1 : HERO BENTO (Typo forte à gauche + symboles éparpillés à droite) -->
+      <section class="hero-row" aria-label="Présentation">
+        <div class="bento-card hero-main">
+          <div class="hero-top">
+            <h1 class="hero-title">
+              Moins apprendre<br />
+              par cœur.<br />
+              <span class="text-accent">Mieux comprendre.</span>
+            </h1>
+
+            <!-- Flèche courbée discrète vers le panneau symbolique -->
+            <svg class="hero-arrow" viewBox="0 0 110 62" fill="none" aria-hidden="true">
+              <path d="M6 48C28 18 64 12 96 26" stroke="#C84116" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M84 13L99 27L81 36" stroke="#C84116" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
           <p class="hero-subtitle">
-            Maths, physique et sciences en français et en néerlandais à domicile à Bruxelles, du primaire à la 6e secondaire.
+            Je donne cours particuliers de maths, physique et sciences à domicile à Bruxelles, du primaire à la 6e secondaire, en français et en néerlandais.
           </p>
-          <div class="hero-action">
+
+          <div class="cta-pair">
             <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20je%20souhaite%20discuter%20de%20la%20situation%20scolaire%20de%20mon%20enfant." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
-              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2m5.81 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38"/></svg>
-              Parler à Nasser sur WhatsApp
+              Me parler de votre enfant
             </a>
-            <span class="hero-note">Réponse directe, sans engagement.</span>
+            <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20j%27ai%20une%20question%20sur%20les%20cours%20particuliers." target="_blank" rel="noopener noreferrer" class="btn-round" aria-label="Écrire à Nasser sur WhatsApp">
+              <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2m5.81 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38"/></svg>
+            </a>
           </div>
+          <p class="hero-note">Un premier message pour en discuter, sans engagement.</p>
         </div>
 
-        <!-- Élément signature : vraie démonstration de la méthode (Loi d'Ohm) -->
-        <aside class="notebook-sheet" aria-label="Exemple de méthode : Loi d'Ohm">
-          <div class="notebook-header">
-            <span>Ex. Loi d'Ohm</span>
-            <span>FR &amp; NL</span>
+        <!-- Panneau typographique et symbolique (maths / sciences / FR-NL) -->
+        <div class="bento-card hero-art textured-panel" aria-hidden="true">
+          <div class="art-symbols-mobile">
+            <span class="m-sym r1">π</span>
+            <span class="m-sym m-accent r2">√</span>
+            <span class="m-sym r3">Δ</span>
+            <span class="m-sym r4">÷</span>
+            <span class="m-tag">FR</span>
+            <span class="m-sym m-accent r1">x</span>
+            <span class="m-sym r2">=</span>
+            <span class="m-tag">NL</span>
           </div>
+          <svg class="art-symbols" viewBox="0 0 360 440" xmlns="http://www.w3.org/2000/svg">
+            <!-- Repères géométriques fins -->
+            <g fill="#131418">
+              <!-- Demi-cercle contrasté haut gauche -->
+              <circle cx="82" cy="48" r="14" fill="none" stroke="#131418" stroke-width="2.5"/>
+              <path d="M82 34a14 14 0 0 1 0 28Z" fill="#131418"/>
 
-          <div class="notebook-row is-crossed">
-            <span class="row-label">Par cœur</span>
-            <p class="row-main"><s>U = R &times; I</s></p>
-            <p class="row-note">Oublié dès que l'énoncé change.</p>
-          </div>
+              <!-- Astérisque 8 branches haut droite -->
+              <g transform="translate(278 68)">
+                <path d="M0-22V22M-22 0H22M-15.5-15.5L15.5 15.5M15.5-15.5L-15.5 15.5" stroke="#131418" stroke-width="5.5" stroke-linecap="round"/>
+              </g>
 
-          <div class="notebook-row is-understood">
-            <span class="row-label">Compris</span>
-            <p class="row-main">Plus le circuit résiste, plus il faut pousser fort.</p>
-            <p class="row-note">La formule revient toute seule.</p>
-          </div>
+              <!-- Cercle pointé bas droite -->
+              <circle cx="286" cy="368" r="19" fill="none" stroke="#131418" stroke-width="2.6"/>
+              <circle cx="286" cy="368" r="4.5" fill="#C84116"/>
 
-          <div class="notebook-footer">
-            <div class="stamp-stat">
-              <strong>+25</strong>
-              <span>élèves accompagnés à Bruxelles</span>
-            </div>
-            <p class="stamp-zone">Hors Bruxelles&nbsp;: à discuter</p>
-          </div>
-        </aside>
-      </div>
-    </section>
+              <!-- Petit astérisque bas gauche -->
+              <g transform="translate(56 382)">
+                <path d="M0-13V13M-13 0H13M-9.2-9.2L9.2 9.2M9.2-9.2L-9.2 9.2" stroke="#131418" stroke-width="3.6" stroke-linecap="round"/>
+              </g>
+            </g>
 
-    <!-- CONSTAT : Fond sombre texturé, lignes éditoriales -->
-    <section class="section-dark constat-section">
-      <div class="container constat-grid">
-        <div class="constat-head reveal">
-          <p class="eyebrow eyebrow-light">Le constat</p>
-          <h2 class="section-title">Trois problèmes que trop de parents connaissent.</h2>
-          <p class="constat-sub">Payer des heures de cours ne suffit pas si rien ne reste après.</p>
+            <!-- Lettres et symboles éparpillés -->
+            <g class="glyph-drift" font-family="'Bricolage Grotesque', system-ui, sans-serif" font-weight="800" fill="#131418" text-anchor="middle">
+              <text x="150" y="138" font-size="88" transform="rotate(-14 150 138)">π</text>
+              <text x="272" y="182" font-size="78" transform="rotate(11 272 182)">Δ</text>
+              <text x="92" y="246" font-size="84" transform="rotate(18 92 246)">√</text>
+              <text x="218" y="274" font-size="76" transform="rotate(-18 218 274)">÷</text>
+              <text x="156" y="376" font-size="84" transform="rotate(9 156 376)" fill="#C84116">x</text>
+              <text x="292" y="284" font-size="60" transform="rotate(-8 292 284)">=</text>
+              <text x="64" y="136" font-size="48" transform="rotate(22 64 136)">+</text>
+              <text x="210" y="102" font-size="22" font-weight="700" letter-spacing="2" transform="rotate(8 210 102)">FR</text>
+              <text x="72" y="322" font-size="22" font-weight="700" letter-spacing="2" transform="rotate(-15 72 322)">NL</text>
+            </g>
+          </svg>
         </div>
+      </section>
 
-        <ol class="constat-list">
-          <li class="constat-item reveal">
-            <span class="constat-num">01</span>
-            <div>
-              <h3>Les heures passent, les points ne bougent pas.</h3>
-              <p>On sort du cours rassuré, puis devant la feuille d'interro, c'est de nouveau le vide.</p>
+      <!-- LIGNE 2 : RANGÉE DE 3 CARTES (Preuves immédiates) -->
+      <section class="proof-row" id="avis" aria-label="Retours et expérience">
+        <!-- Carte 1 : Avis réel d'un parent (prête pour tes vraies phrases) -->
+        <article class="bento-card proof-quote reveal">
+          <div class="quote-top">
+            <span class="mini-label">Avis de parents</span>
+            <span class="quote-mark" aria-hidden="true">”</span>
+          </div>
+          <blockquote class="quote-body">
+            <p>[À remplacer par une phrase exacte qu’un parent t’a dite, même courte et simple.]</p>
+            <footer>Parent d’un élève · [classe], Bruxelles</footer>
+          </blockquote>
+        </article>
+
+        <!-- Carte 2 : Posture & ancienneté -->
+        <article class="bento-card proof-about reveal">
+          <div>
+            <h2>Plus de 5 ans à aider les élèves à vraiment comprendre.</h2>
+            <p>Un accompagnement sérieux et régulier, en français et en néerlandais, à domicile à Bruxelles.</p>
+            <a href="#methode" class="text-link">Voir comment je travaille</a>
+          </div>
+
+          <div class="subject-badges" aria-label="Langues et matières">
+            <div class="badge-stack" aria-hidden="true">
+              <span class="dot-badge dot-ink">FR</span>
+              <span class="dot-badge dot-accent">NL</span>
+              <span class="dot-badge dot-paper">π</span>
             </div>
-          </li>
+            <span class="badge-caption">Du primaire<br />à la 6e secondaire</span>
+          </div>
+        </article>
 
-          <li class="constat-item reveal">
-            <span class="constat-num">02</span>
-            <div>
-              <h3>Vous ne savez pas ce qui est travaillé.</h3>
-              <p>Pas de retour clair après les séances. Les lacunes réapparaissent au moment du bulletin.</p>
-            </div>
-          </li>
+        <!-- Carte 3 : Chiffre repère + trame géométrique -->
+        <article class="bento-card proof-stat textured-panel reveal">
+          <svg class="stat-mesh" viewBox="0 0 380 280" fill="none" aria-hidden="true">
+            <!-- Grille courbe inspirée d'un plan mathématique -->
+            <ellipse cx="265" cy="240" rx="220" ry="185" stroke="#131418" stroke-opacity="0.22" stroke-width="1.2"/>
+            <ellipse cx="265" cy="240" rx="175" ry="145" stroke="#131418" stroke-opacity="0.22" stroke-width="1.2"/>
+            <ellipse cx="265" cy="240" rx="125" ry="102" stroke="#131418" stroke-opacity="0.22" stroke-width="1.2"/>
+            <ellipse cx="265" cy="240" rx="75" ry="60" stroke="#131418" stroke-opacity="0.22" stroke-width="1.2"/>
+            <path d="M55 280C125 140 245 78 380 55" stroke="#131418" stroke-opacity="0.24" stroke-width="1.2"/>
+            <path d="M125 280C185 170 278 125 380 112" stroke="#131418" stroke-opacity="0.24" stroke-width="1.2"/>
+            <path d="M210 280C248 205 310 175 380 168" stroke="#131418" stroke-opacity="0.24" stroke-width="1.2"/>
+            <path d="M40 160Q200 185 380 265" stroke="#131418" stroke-opacity="0.22" stroke-width="1.2"/>
+            <path d="M40 92Q215 112 380 218" stroke="#131418" stroke-opacity="0.22" stroke-width="1.2"/>
+            <g transform="translate(56 226)">
+              <path d="M0-22V22M-22 0H22M-15.5-15.5L15.5 15.5M15.5-15.5L-15.5 15.5" stroke="#131418" stroke-width="5.5" stroke-linecap="round"/>
+            </g>
+          </svg>
 
-          <li class="constat-item reveal">
-            <span class="constat-num">03</span>
-            <div>
-              <h3>La panique avant chaque examen.</h3>
-              <p>On révise dans l'urgence la veille, la pression monte à la maison, et tout s'évapore après.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
+          <div class="stat-content">
+            <span class="big-stat">+25</span>
+            <p class="stat-caption">élèves suivis à Bruxelles</p>
+            <span class="stat-sub">avec des parents satisfaits sur la durée</span>
+          </div>
+        </article>
+      </section>
 
-    <!-- MÉTHODE : Colonne sticky à gauche avec suivi de progression + 5 étapes -->
-    <section class="section-paper method-section" id="methode">
-      <div class="container method-grid">
-        <div class="method-sticky">
-          <p class="eyebrow">La méthode</p>
-          <h2 class="section-title">Ce qui change pendant le cours.</h2>
-          <p class="method-intro">Je ne viens pas surveiller des devoirs ni faire relire un syllabus.</p>
+      <!-- SECTION 3 : MA MÉTHODE (Sticky gauche + étapes courtes à droite) -->
+      <section class="method-row" id="methode" aria-label="Ma méthode">
+        <div class="bento-card method-sticky">
+          <p class="eyebrow">Ma méthode</p>
+          <h2>Pourquoi les heures de cours ne suffisent pas toujours.</h2>
+          <p class="method-lead">
+            Beaucoup de parents me disent la même chose&nbsp;: «&nbsp;Il travaille longtemps, mais devant la feuille d’interro, il bloque quand même.&nbsp;»
+          </p>
 
           <nav class="step-rail" aria-label="Étapes de la méthode">
-            <a href="#etape-1" class="rail-link is-active" data-step="etape-1"><span>01</span> Zéro par cœur</a>
+            <a href="#etape-1" class="rail-link is-active" data-step="etape-1"><span>01</span> Le pourquoi d’abord</a>
             <a href="#etape-2" class="rail-link" data-step="etape-2"><span>02</span> Relier les chapitres</a>
-            <a href="#etape-3" class="rail-link" data-step="etape-3"><span>03</span> Exercer à deux</a>
-            <a href="#etape-4" class="rail-link" data-step="etape-4"><span>04</span> Ne pas subir le cours</a>
+            <a href="#etape-3" class="rail-link" data-step="etape-3"><span>03</span> Exercer ensemble</a>
+            <a href="#etape-4" class="rail-link" data-step="etape-4"><span>04</span> Sans jugement</a>
             <a href="#etape-5" class="rail-link" data-step="etape-5"><span>05</span> Entre deux séances</a>
           </nav>
         </div>
 
-        <div class="method-list">
-          <article class="method-step reveal" id="etape-1">
+        <div class="method-steps">
+          <article class="bento-card method-step reveal" id="etape-1">
             <span class="step-num">01</span>
-            <h3>Zéro par cœur</h3>
-            <p>On ne retient aucune formule sans comprendre d'où elle sort. Parfois on va un cran plus loin que le cours pour que tout devienne logique.</p>
+            <h3>J’explique le pourquoi avant la formule.</h3>
+            <p>Tant que votre enfant n’a pas compris d’où ça vient, on ne passe pas à la suite.</p>
           </article>
 
-          <article class="method-step reveal" id="etape-2">
+          <article class="bento-card method-step reveal" id="etape-2">
             <span class="step-num">02</span>
-            <h3>Relier les chapitres</h3>
-            <p>Une règle de maths éclaire souvent un exercice de physique ou de sciences. Quand les idées se connectent, la mémoire travaille deux fois moins.</p>
+            <h3>Je relie les chapitres entre eux.</h3>
+            <p>Quand une règle de maths éclaire un exercice de physique, il y a beaucoup moins à retenir.</p>
           </article>
 
-          <article class="method-step reveal" id="etape-3">
+          <article class="bento-card method-step reveal" id="etape-3">
             <span class="step-num">03</span>
-            <h3>Exercer à deux</h3>
-            <p>Je ne reste pas assis à regarder. On attaque les exercices ensemble, on repère exactement où l'erreur se glisse et on corrige le réflexe.</p>
+            <h3>On fait les exercices ensemble.</h3>
+            <p>Je ne reste pas à regarder&nbsp;: je repère vite l’erreur qui revient et on corrige le réflexe.</p>
           </article>
 
-          <article class="method-step reveal" id="etape-4">
+          <article class="bento-card method-step reveal" id="etape-4">
             <span class="step-num">04</span>
-            <h3>Un cours qu'on ne subit pas</h3>
-            <p>Personne n'apprend bien avec un prof imposé. Je crée un vrai contact pour que l'élève ait envie de comprendre et ose poser chaque question.</p>
+            <h3>On avance calmement, sans jugement.</h3>
+            <p>Votre enfant peut poser chaque question sans gêne, jusqu’à ce que tout devienne clair.</p>
           </article>
 
-          <article class="method-step method-step-dark reveal" id="etape-5">
+          <article class="bento-card method-step method-step-dark reveal" id="etape-5">
             <span class="step-num">05</span>
             <h3>Bloqué entre deux séances&nbsp;?</h3>
-            <p>Un message suffit. Je ne garantis pas une réponse à la minute, mais dès qu'un suivi est en place je réponds quand je peux pour éviter qu'un blocage traîne jusqu'au cours suivant.</p>
+            <p>S’il coince sur un exercice à la maison, il peut m’envoyer un message. Je ne garantis pas une réponse à la minute, mais je réponds dès que je peux pour éviter qu’un blocage traîne jusqu’au cours suivant.</p>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- QUI DONNE COURS : Format éditorial ouvert, sans témoignage inventé -->
-    <section class="section-paper about-section">
-      <div class="container about-grid reveal">
-        <div class="about-margin">
-          <span class="about-big">+25</span>
-          <p class="about-meta">élèves suivis<br />Français &amp; néerlandais<br />Primaire à 6e secondaire</p>
-        </div>
+      <!-- SECTION 4 : QUI VA ACCOMPAGNER VOTRE ENFANT -->
+      <section class="about-row" id="parcours" aria-label="Qui suis-je">
+        <aside class="bento-card about-dark dot-texture reveal">
+          <div class="about-metric">
+            <strong>+5 ans</strong>
+            <span>de cours particuliers</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="about-metric">
+            <strong>+25</strong>
+            <span>élèves accompagnés</span>
+          </div>
+          <p class="about-langs">Maths · Physique · Sciences<br />Français &amp; néerlandais</p>
+        </aside>
 
-        <div class="about-content">
-          <p class="eyebrow">Qui donne cours</p>
-          <h2 class="section-title">J'ai réussi sans apprendre par cœur. C'est ça que je transmets.</h2>
+        <article class="bento-card about-main reveal">
+          <p class="eyebrow">Qui suis-je</p>
+          <h2>Qui va accompagner votre enfant&nbsp;?</h2>
           <p>
-            Je m'appelle Nasser. J'ai terminé mon secondaire en tête de classe en maths et en sciences, et je poursuis aujourd'hui dans les sciences appliquées.
+            Je m’appelle Nasser. J’ai terminé mon secondaire premier de classe en maths et en sciences, et je poursuis aujourd’hui en sciences de l’ingénieur.
           </p>
           <p>
-            Je donne cours en français et en néerlandais à Bruxelles. Si j'ai eu ces résultats sans passer mes nuits à réciter des feuilles, c'est parce que je refusais d'avancer sans comprendre le pourquoi. Aujourd'hui, j'applique exactement cette approche avec chaque élève.
+            Si j’ai réussi sans passer mes soirées à apprendre par cœur, c’est parce que je refusais d’avancer sans comprendre. C’est exactement cette manière de travailler que je transmets depuis plus de 5 ans, en français et en néerlandais.
           </p>
-        </div>
-      </div>
+          <p class="about-place">À domicile partout à Bruxelles · Hors Bruxelles sur discussion</p>
+        </article>
+      </section>
 
-      <!-- Témoignages : volontairement masqués tant que tu n'as pas tes vrais retours de parents.
-           Décommente et remplace quand tu es prêt :
-      <div class="container testimonials-row">
-        <blockquote class="testimonial-item">
-          <p>« Texte exact du parent »</p>
-          <footer>Parent d'un élève, Bruxelles</footer>
-        </blockquote>
-      </div>
-      -->
-    </section>
-
-    <!-- FAQ : Flip 3D sur PC (survol ou clic), accordéon fluide sur mobile, zéro consigne écrite -->
-    <section class="section-paper faq-section">
-      <div class="container">
-        <div class="faq-head reveal">
+      <!-- SECTION 5 : QUESTIONS PRATIQUES -->
+      <section class="faq-section" id="questions" aria-label="Questions pratiques">
+        <div class="faq-heading reveal">
           <p class="eyebrow">Questions pratiques</p>
-          <h2 class="section-title">Ce qu'on me demande avant d'écrire.</h2>
+          <h2>Ce qu’on me demande avant d’écrire.</h2>
         </div>
 
         <div class="faq-grid">
@@ -210,11 +289,11 @@
             <span class="faq-inner">
               <span class="faq-front">
                 <span class="faq-num">01</span>
-                <span class="faq-q">Et pour les tarifs&nbsp;?</span>
+                <span class="faq-q">Quel est le tarif&nbsp;?</span>
                 <span class="faq-icon" aria-hidden="true">+</span>
               </span>
               <span class="faq-back">
-                <span class="faq-a">Aucun prix affiché ici, et pas de tarifs d'agence. On en discute en privé selon le niveau et le trajet, pour trouver un montant que vous pouvez assumer sur la durée.</span>
+                <span class="faq-a">Je n’affiche pas de prix fixe ni de tarif d’agence. On en parle en privé selon le niveau et le trajet, pour trouver un montant réaliste dans la durée.</span>
               </span>
             </span>
           </button>
@@ -223,11 +302,11 @@
             <span class="faq-inner">
               <span class="faq-front">
                 <span class="faq-num">02</span>
-                <span class="faq-q">Vous vous déplacez où&nbsp;?</span>
+                <span class="faq-q">Où est-ce que vous vous déplacez&nbsp;?</span>
                 <span class="faq-icon" aria-hidden="true">+</span>
               </span>
               <span class="faq-back">
-                <span class="faq-a">À domicile partout à Bruxelles. En dehors de Bruxelles, c'est à discuter selon la distance et vos disponibilités.</span>
+                <span class="faq-a">À domicile partout à Bruxelles. En dehors de Bruxelles, écrivez-moi quand même&nbsp;: on voit ensemble selon la distance et vos disponibilités.</span>
               </span>
             </span>
           </button>
@@ -240,7 +319,7 @@
                 <span class="faq-icon" aria-hidden="true">+</span>
               </span>
               <span class="faq-back">
-                <span class="faq-a">Toutes les maths, la physique et les sciences, du primaire jusqu'à la 6e secondaire.</span>
+                <span class="faq-a">Toutes les maths, la physique et les sciences, du primaire jusqu’à la 6e secondaire.</span>
               </span>
             </span>
           </button>
@@ -253,7 +332,7 @@
                 <span class="faq-icon" aria-hidden="true">+</span>
               </span>
               <span class="faq-back">
-                <span class="faq-a">Je donne cours en français et en néerlandais. Pour le néerlandais ou une demande particulière en anglais, on en discute simplement en privé selon le besoin de l'élève.</span>
+                <span class="faq-a">Je donne cours en français et en néerlandais. Pour une demande particulière en néerlandais ou en anglais, on en discute simplement en privé selon les besoins de votre enfant.</span>
               </span>
             </span>
           </button>
@@ -262,42 +341,46 @@
             <span class="faq-inner">
               <span class="faq-front">
                 <span class="faq-num">05</span>
-                <span class="faq-q">Comment ça démarre&nbsp;?</span>
+                <span class="faq-q">Comment ça se passe pour commencer&nbsp;?</span>
                 <span class="faq-icon" aria-hidden="true">+</span>
               </span>
               <span class="faq-back">
-                <span class="faq-a">Envoyez la classe de votre enfant, la langue du cours et ce qui bloque sur WhatsApp. On en discute brièvement pour voir si ma façon de travailler vous convient.</span>
+                <span class="faq-a">Envoyez-moi sur WhatsApp la classe de votre enfant, la langue du cours et ce qui lui pose souci. On échange quelques minutes pour voir si ma façon de travailler vous convient.</span>
               </span>
             </span>
           </button>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- CTA FINAL : Bandeau asymétrique sombre -->
-    <section class="section-dark cta-section">
-      <div class="container cta-grid reveal">
-        <div>
-          <h2 class="cta-title">Un blocage à dénouer avant le prochain bulletin&nbsp;?</h2>
-          <p class="cta-sub">Écrivez-moi la classe et la matière qui coince, on regarde ça ensemble.</p>
+      <!-- SECTION 6 : SLOGAN & CONTACT FINAL -->
+      <section class="bento-card cta-final dot-texture reveal" aria-label="Contact">
+        <p class="slogan-eyebrow">En résumé</p>
+        <h2 class="slogan-title">«&nbsp;Comprendre une fois vaut mieux que réviser dix fois.&nbsp;»</h2>
+        <p class="cta-sub">
+          Si votre enfant bloque sur un chapitre en ce moment, écrivez-moi simplement sa classe et la matière.
+        </p>
+
+        <div class="cta-pair">
+          <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20je%20souhaite%20discuter%20de%20la%20situation%20scolaire%20de%20mon%20enfant." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            Écrire à Nasser sur WhatsApp
+          </a>
+          <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20j%27ai%20une%20question%20sur%20les%20cours%20particuliers." target="_blank" rel="noopener noreferrer" class="btn-round btn-round-dark" aria-label="Ouvrir WhatsApp">
+            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2m5.81 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38"/></svg>
+          </a>
         </div>
-        <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20je%20souhaite%20discuter%20de%20la%20situation%20scolaire%20de%20mon%20enfant." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
-          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2m5.81 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38"/></svg>
-          Écrire à Nasser sur WhatsApp
-        </a>
-      </div>
-    </section>
+      </section>
 
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 cours.hafid.be</span>
+      <span>© 2026 cours.hafid.be · Bruxelles</span>
       <a href="https://design.hafid.be" class="footer-link">design.hafid.be →</a>
     </div>
   </footer>
 
-  <!-- Bouton flottant WhatsApp (seul élément avec ombre portée) -->
+  <!-- Bouton flottant WhatsApp (seul élément avec box-shadow) -->
   <a href="https://wa.me/32470388155?text=Bonjour%20Nasser%2C%20j%27ai%20une%20question%20sur%20les%20cours%20particuliers." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Parler à Nasser sur WhatsApp">
     <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2m5.81 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38"/></svg>
     <span>Parler à Nasser</span>

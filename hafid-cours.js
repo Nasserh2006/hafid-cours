@@ -1,4 +1,43 @@
-// 1. Révélation douce des sections sous la ligne de flottaison (jamais bloquante)
+// 1. Bordure subtile sur le header translucide au scroll
+const siteHeader = document.getElementById('siteHeader');
+if (siteHeader) {
+  const onScroll = () => {
+    siteHeader.classList.toggle('is-scrolled', window.scrollY > 10);
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+}
+
+// 2. Menu mobile compact
+const menuToggle = document.getElementById('menuToggle');
+const mobileDrawer = document.getElementById('mobileDrawer');
+
+if (menuToggle && mobileDrawer) {
+  const closeMenu = () => {
+    menuToggle.classList.remove('is-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    mobileDrawer.hidden = true;
+  };
+
+  menuToggle.addEventListener('click', () => {
+    const willOpen = mobileDrawer.hidden;
+    mobileDrawer.hidden = !willOpen;
+    menuToggle.classList.toggle('is-open', willOpen);
+    menuToggle.setAttribute('aria-expanded', String(willOpen));
+  });
+
+  mobileDrawer.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 960 && !mobileDrawer.hidden) {
+      closeMenu();
+    }
+  });
+}
+
+// 3. Révélation douce des blocs au scroll (non-bloquante)
 const revealElements = document.querySelectorAll('.reveal');
 
 if ('IntersectionObserver' in window) {
@@ -11,7 +50,7 @@ if ('IntersectionObserver' in window) {
         }
       });
     },
-    { threshold: 0.05, rootMargin: '0px 0px -30px 0px' }
+    { threshold: 0.05, rootMargin: '0px 0px -24px 0px' }
   );
 
   revealElements.forEach((el) => revealObserver.observe(el));
@@ -24,13 +63,13 @@ if ('IntersectionObserver' in window) {
           el.classList.add('is-visible');
         }
       });
-    }, 350);
+    }, 300);
   });
 } else {
   revealElements.forEach((el) => el.classList.add('is-visible'));
 }
 
-// 2. Rail actif dans la colonne sticky "La méthode"
+// 4. Rail actif dans la colonne sticky "Ma méthode"
 const methodSteps = document.querySelectorAll('.method-step[id]');
 const railLinks = document.querySelectorAll('.rail-link[data-step]');
 
@@ -46,15 +85,15 @@ if ('IntersectionObserver' in window && methodSteps.length && railLinks.length) 
         }
       });
     },
-    { rootMargin: '-30% 0px -55% 0px', threshold: 0 }
+    { rootMargin: '-28% 0px -58% 0px', threshold: 0 }
   );
 
   methodSteps.forEach((step) => stepObserver.observe(step));
 }
 
-// 3. FAQ : accordéon sur mobile/tablette, bascule au clic sur desktop tactile/clavier
+// 5. FAQ : accordéon sur mobile/tablette, flip 3D sur desktop
 const faqCards = document.querySelectorAll('.faq-card');
-const mobileQuery = window.matchMedia('(max-width: 900px)');
+const mobileQuery = window.matchMedia('(max-width: 960px)');
 
 faqCards.forEach((card) => {
   card.addEventListener('click', () => {
